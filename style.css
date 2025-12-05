@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f5f8;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background: #0b7c97;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+h2 {
+    margin: 5px 0 0 0;
+    font-weight: 300;
+}
+
+section {
+    background: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+input {
+    padding: 10px;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #0b7c97;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #095d71;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #0b7c97;
+    color: white;
+    padding: 12px;
+    text-align: center;   /* <-- Añadido */
+}
+
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;   /* <-- Añadido */
+}
+
+
+button.editar {
+    background-color: #e3a700;
+}
+
+button.eliminar {
+    background-color: #d9534f;
+}
